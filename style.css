@@ -1,0 +1,92 @@
+/* Reset and base styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+  background: hsl(218, 23%, 16%);
+  color: hsl(193, 38%, 86%);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  border: 0;
+}
+
+.advice-card {
+  background: hsl(217, 19%, 24%);
+  border-radius: 1.5rem;
+  box-shadow: 0 0 40px 0 rgba(0,0,0,0.2);
+  padding: 2.5rem 1.5rem 4.5rem 1.5rem;
+  max-width: 540px;
+  width: 90vw;
+  text-align: center;
+  position: relative;
+}
+
+.advice-id {
+  color: hsl(150, 100%, 66%);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+}
+
+#advice-text {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: hsl(193, 38%, 86%);
+  margin: 0 0 2rem 0;
+  line-height: 1.4;
+}
+
+.divider {
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.dice-btn {
+  background: hsl(150, 100%, 66%);
+  border: none;
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 50%;
+  bottom: -32px;
+  transform: translateX(-50%);
+  box-shadow: 0 0 20px hsl(150, 100%, 66%, 0.5);
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.2s;
+}
+.dice-btn:hover, .dice-btn:focus {
+  box-shadow: 0 0 40px hsl(150, 100%, 66%, 0.8);
+  background: hsl(150, 100%, 70%);
+}
+
+@media (min-width: 600px) {
+  .advice-card {
+    padding: 3rem 2.5rem 5rem 2.5rem;
+  }
+  .divider {
+    margin-bottom: 2.5rem;
+  }
+}

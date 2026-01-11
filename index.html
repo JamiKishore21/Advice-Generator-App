@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advice Generator App</title>
+  <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
+  <link href="https://fonts.googleapis.com/css?family=Manrope:800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="advice-card">
+    <h1 class="sr-only">Advice Generator</h1>
+    <p class="advice-id">Advice #<span id="advice-id">...</span></p>
+    <blockquote id="advice-text">Loading advice...</blockquote>
+    <picture>
+      <source media="(min-width: 600px)" srcset="images/pattern-divider-desktop.svg">
+      <img src="images/pattern-divider-mobile.svg" alt="divider" class="divider" />
+    </picture>
+    <button class="dice-btn" aria-label="Get new advice">
+      <img src="images/icon-dice.svg" alt="Dice icon" />
+    </button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
