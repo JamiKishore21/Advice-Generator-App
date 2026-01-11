@@ -17,7 +17,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  diceBtn.addEventListener('click', fetchAdvice);
+  diceBtn.addEventListener('click', (e) => {
+    fetchAdvice();
+    e.target.blur();
+  });
 
   fetchAdvice();
 });
